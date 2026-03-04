@@ -22,6 +22,20 @@
 
 <br/>
 
+
+## 🛠️ Tech Stack
+
+- **Framework** → Flutter (Dart)
+- **State Management** → Provider
+- **Navigation** → Material Drawer + named routes
+- **Data** → Dummy data (in-memory lists/models)
+- **UI** → Material 3 + custom gradients & dark theme
+- **Icons** → Material Icons + custom category styling
+
+<br/>
+
+
+
 ## 📸 Screenshots
 Here are some key screens from the app:
 
@@ -39,17 +53,6 @@ Here are some key screens from the app:
   <img src="screenshots/Side Drawer.png" width="36%" alt="Side Drawer Menu"/>
   <img src="screenshots/Filters.png" width="36%" alt="Filters Screen"/>
 </p>
-
-<br/>
-
-## 🛠️ Tech Stack
-
-- **Framework** → Flutter (Dart)
-- **State Management** → Provider
-- **Navigation** → Material Drawer + named routes
-- **Data** → Dummy data (in-memory lists/models)
-- **UI** → Material 3 + custom gradients & dark theme
-- **Icons** → Material Icons + custom category styling
 
 <br/>
 
