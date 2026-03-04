@@ -26,23 +26,18 @@
 Here are some key screens from the app:
 
 <p float="left" align="center">
-  <img src="screenshots/HomeScreen.png" width="48%" alt="Categories Grid"/>
-  <img src="screenshots/Gallery.png" width="48%" alt="Meals in Category"/>
+  <img src="screenshots/HomeScreen.png" width="36%" alt="Categories Grid"/>
+  <img src="screenshots/Gallery.png" width="36%" alt="Meals in Category"/>
 </p>
 
 <p float="left" align="center">
-  <img src="screenshots/Detailed View.png" width="48%" alt="Meal Detail Screen"/>
-  <img src="screenshots/Favorite toggle.png" width="48%" alt="Meal Added to Favorites"/>
+  <img src="screenshots/Detailed View.png" width="36%" alt="Meal Detail Screen"/>
+  <img src="screenshots/Favorite toggle.png" width="36%" alt="Meal Added to Favorites"/>
 </p>
 
 <p float="left" align="center">
-  <img src="screenshots/Favourite Screen.png" width="48%" alt="Favorites Screen"/>
-  <img src="screenshots/Filters.png" width="48%" alt="Filters Screen"/>
-</p>
-
-<p float="left" align="center">
-  <img src="screenshots/Side Drawer.png" width="48%" alt="Side Drawer Menu"/>
-  <!-- Add one more screenshot here if you have it, or leave empty -->
+  <img src="screenshots/Side Drawer.png" width="36%" alt="Side Drawer Menu"/>
+  <img src="screenshots/Filters.png" width="36%" alt="Filters Screen"/>
 </p>
 
 <br/>
