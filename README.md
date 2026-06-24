@@ -45,11 +45,6 @@ Here are some key screens from the app:
 </p>
 
 <p float="left" align="center">
-  <img src="screenshots/Detailed View.png" width="36%" alt="Meal Detail Screen"/>
-  <img src="screenshots/Favorite toggle.png" width="36%" alt="Meal Added to Favorites"/>
-</p>
-
-<p float="left" align="center">
   <img src="screenshots/Side Drawer.png" width="36%" alt="Side Drawer Menu"/>
   <img src="screenshots/Filters.png" width="36%" alt="Filters Screen"/>
 </p>
